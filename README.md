@@ -16,35 +16,160 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+   Description:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Avialog
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Avialog is an equipment (vehicle) management app that helps you track maintenance, repairs, expenses, and reminders — all in one place.
+No accounts. No cloud. All data is stored locally on your device.
 
-## Get a fresh project
+The app supports multiple types of equipment (passenger cars, airplanes, helicopters, etc.). For each unit, you can manage a task checklist, monthly expenses, technical specifications, and a general overview.
 
-When you're ready, run:
+Core Features
+Equipment Management
 
-```bash
-npm run reset-project
-```
+Add one or multiple equipment units
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Equipment types: Passenger Car, Airplane, Helicopter, Other
 
-## Learn more
+Basic details: brand, model, serial number, year
 
-To learn more about developing your project with Expo, look at the following resources:
+Technical specifications:
+Mileage
+Fuel type
+Engine capacity
+Registration number
+Fuel consumption
+Engine type
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Task Checklist:
 
-## Join the community
+- Task title and description
+- Start and completion dates
+- Priority levels: Low / Medium / High
+- Status: To Do / Done
+- Notes for each task
+- Mark tasks as completed
+- Navigate to task details
 
-Join our community of developers creating universal apps.
+Expenses Tracking
+Add expenses (title, amount, date)
+Group expenses by month
+Yearly expense bar chart
+View expense list for a selected month
+Equipment Overview
+Brand and model
+Current mileage
+Mileage update date
+Year
+Registration
+Technical specifications
+Settings
+Select active equipment
+Add new equipment
+Distance units: KM / Miles
+Volume units: Liters / Gallons
+Update mileage (value + date)
+Screens
+Index
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Entry screen with initial checks:
+Has Launch screen been shown? (Yes / No)
+Is there any equipment added? (Yes / No)
+
+After loading, navigates to:
+Launch
+Add Equipment
+or Checklist
+Launch
+
+Welcome screen:
+Logo
+Tagline: “Take control of your equipment”
+Short description (maintenance, repairs, expenses, reminders, no accounts)
+“Continue” button
+Add Equipment
+
+Two-step equipment creation:
+Step 1
+Type
+Brand
+Model
+Serial number
+Year
+Step 2
+Mileage
+Fuel type
+Engine capacity
+Registration
+Fuel consumption
+Engine type
+After saving → navigates to Checklist.
+
+Checklist (Tab):
+List of tasks for selected equipment
+Mark tasks as done
+Navigate to task details
+Add new task
+Task [id]
+
+Task details screen:
+
+- Title
+- Description
+- Dates
+- Priority
+- Status
+- Notes
+- Mark as completed
+- Add note
+
+Expenses (Tab):
+
+- Total expenses amount
+- Yearly expenses bar chart
+- Monthly grouped expense list
+- Navigate to selected month expenses
+- Add new expense
+
+Expenses [id]:
+
+- List of expenses for selected month
+- Name, date, and amount for each entry
+
+Review (Tab)
+
+Overview of selected equipment:
+
+- Brand
+- Model
+- Mileage
+- Mileage update date
+- Year
+- Registration
+- Technical specifications
+- Option to update mileage (New Mileage form)
+
+Settings (Tab):
+
+- Select equipment (action sheet)
+- “Add Equipment”
+- Distance units (KM / Miles)
+- Volume units (Liters / Gallons)
+
+Forms (Modals / Separate Screens)
+
+New Task:
+Title
+Description
+Completion date
+Priority
+
+New Expense:
+Name
+Price
+Date
+
+New Mileage:
+Mileage value
+Date
